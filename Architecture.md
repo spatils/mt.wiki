@@ -9,7 +9,7 @@ This is a front-end tool. It Is used to configure and monitor migration process.
 **Job Server**
 Migration activities are executed on the JobServer. There can be multiple job servers. Multiple job servers can be deployed on the single server or multiple servers.  Job servers can be deployed on any compatible application server. 
 
-**Binaries **
+**Binaries**
 There is the group of the jars and configuration files used by Hibernate, Documentum, SharePoint , Quartz, Database processes 
 
 **Development Workspace**
