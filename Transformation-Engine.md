@@ -1,3 +1,5 @@
+![](https://i.imgur.com/cyCaDgO.png)
+
 * Transformation engine integrated as a part of migration process
 * Dynamic mapping of source and target attributes 
 * Custom java functions can be used to create transformation logic
