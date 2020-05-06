@@ -1,3 +1,6 @@
+
+![](https://i.imgur.com/OiEHuyu.png)
+
 * GWT based front end for handling configuration
 * Batch Configuration
 * Connection configuration 
@@ -9,4 +12,3 @@
 * Search for records
 * Mapping of data
 * Declare expressions
-![](https://i.imgur.com/OiEHuyu.png)
