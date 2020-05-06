@@ -1,4 +1,4 @@
-**Workspace Setup **
+**Workspace Setup** 
 
 Pre-requites
 Software 
