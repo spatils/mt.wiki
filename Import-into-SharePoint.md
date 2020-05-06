@@ -1,3 +1,5 @@
+![](https://i.imgur.com/Gn8iqyF.png)
+
 * Import documents into SharePoint site
 * Create folders 
 * Apply metadata attributes 
