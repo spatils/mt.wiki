@@ -7,3 +7,4 @@
 * Ability to export only metadata of the documents 
 * Export directory, batch size, frequency of execution is controlled by configuration
 * Object Model and attributes are controlled using configuration
+![](https://i.imgur.com/5AbXpCS.png)
