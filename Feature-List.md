@@ -1,1 +1,0 @@
-this page explains list of features available
