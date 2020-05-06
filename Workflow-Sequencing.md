@@ -1,3 +1,5 @@
+![](https://i.imgur.com/vXwQs7C.png)
+
 * Order of Phases can be configured
 * Batch size configurable
 * Phases can be deployed on multiple servers
