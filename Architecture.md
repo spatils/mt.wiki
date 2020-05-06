@@ -1,3 +1,4 @@
+![](https://i.imgur.com/1qXwS3b.png)
 Manage transfer utility can be deployed on either Windows/ UNIX based operating system. This utility can spread across multiple servers. Resources can be allocated to various components based on throughput requirement.
 Here are main components of the architecture 
 **Manage Transfer Admin Utility** 
